@@ -1,0 +1,2 @@
+# Botanical data
+Scientific records will be cleaned and divided into small indexed batches before publication. No species data has been imported yet. Preserve source identifiers, attribution and licensing.
