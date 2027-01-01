@@ -781,21 +781,21 @@
     "lon": -124,
     "image": "",
     "source": "https://www.kew.org/plants/california-pitcher-plant",
-    "status": "Source linked – partial check"
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
     "name": "Portuguese sundew",
     "scientific": "Drosophyllum lusitanicum",
-    "fact": "Sticky fixed tentacles",
-    "description": "Captures insects on resinous leaf secretions in relatively dry habitats.",
+    "fact": "Passive sticky leaf traps",
+    "description": "Glandular secretions capture prey without the leaf bending toward it.",
     "locations": "Portugal; Spain; Morocco",
     "range": "Native (unless noted)",
     "lat": 38,
     "lon": -8,
     "image": "",
-    "source": "https://www.botanicgardens.org/blog/plant-predators-adhesive-traps",
-    "status": "Source linked – partial check"
+    "source": "https://www.mdpi.com/1422-0067/27/24/11123",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
@@ -808,8 +808,8 @@
     "lat": 17,
     "lon": -94,
     "image": "",
-    "source": "https://navigate.botanicgardens.org/weboi/oecgi2.exe/INET_ECM_DispPl?NAMENUM=16434",
-    "status": "Source linked – partial check"
+    "source": "https://libguides.nybg.org/c.php?g=654975&p=4597483",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
@@ -892,14 +892,14 @@
     "lat": -24,
     "lon": 29,
     "image": "",
-    "source": "https://www.kew.org/sites/default/files/2019-04/Sustainable%20wild%20plants.pdf",
-    "status": "Source linked – partial check"
+    "source": "https://www.kew.org/sites/default/files/2019-04/Sustainable%20wild%20plants.pdf#page=72",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
     "name": "Namibian resurrection plant",
     "scientific": "Lindernia intrepida",
-    "fact": "Survives drying rock pools",
+    "fact": "Aquatic plant capable of recovering from drought",
     "description": "Aquatic plant resumes growth when temporary pools refill.",
     "locations": "Namibia",
     "range": "Native (unless noted)",
@@ -907,7 +907,7 @@
     "lon": 16,
     "image": "",
     "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A805152-1/general-information",
-    "status": "Source linked – partial check"
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
@@ -920,8 +920,8 @@
     "lat": 30,
     "lon": -9,
     "image": "",
-    "source": "https://www.kew.org/read-and-watch/extreme-plant-survivors-baobab",
-    "status": "Source linked – partial check"
+    "source": "https://www.kew.org/plants/argan-tree",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
@@ -963,21 +963,21 @@
     "lon": -117,
     "image": "",
     "source": "https://www.kew.org/plants/shortleaf-liveforever",
-    "status": "Source linked – partial check"
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
     "name": "St Helena ebony",
     "scientific": "Trochetiopsis ebenus",
-    "fact": "Recovered through propagation",
-    "description": "Island shrub survived in inaccessible cliff habitat after severe decline.",
+    "fact": "Rediscovered in 1980 and reintroduced through propagation",
+    "description": "An island-endemic shrub once believed extinct; cultivated clones survive in botanical gardens.",
     "locations": "Saint Helena",
     "range": "Native (unless noted)",
     "lat": -16,
     "lon": -5.7,
     "image": "",
-    "source": "https://www.kew.org/read-and-watch/extreme-plant-survivors-baobab",
-    "status": "Source linked – partial check"
+    "source": "https://wrap.warwick.ac.uk/id/eprint/186931/1/WRAP_Theses_deVries_2023.pdf#page=34",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
@@ -1116,8 +1116,8 @@
     "lat": 38,
     "lon": 3,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.eionet.europa.eu/etcs/etc-be/products/etc-be-products/etc-be-report-2025-2-interpretation-manual-of-the-marine-eunis-habitats-in-the-nature-restoration-regulation/%40%40download/file/ETC%2520BE%2520Report%25202025-02_Interpretation%2520manual%2520of%2520the%2520marine%2520EUNIS%2520habitats%2520in%2520the%2520Nature%2520Restoration%2520Regulation_v3.pdf#page=49",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -1130,22 +1130,22 @@
     "lat": 46,
     "lon": 12,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://cfb.unh.edu/phycokey/Choices/Anomalous_Items/Aquatic_macrophytes/submerged_leaves/VALLISNERIA/Vallisneria_key.html",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Water soldier",
     "scientific": "Stratiotes aloides",
-    "fact": "Seasonal floating rosettes",
-    "description": "Rosettes can rise to the surface during the growing season and sink in colder months.",
+    "fact": "Underwater and surface-growing rosettes",
+    "description": "This aquatic plant has submerged and emergent growth forms; the latter forms rosettes at the water surface.",
     "locations": "Europe; western Asia",
     "range": "Native range – verify",
     "lat": 55,
     "lon": 20,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.aphis.usda.gov/plant_health/plant_pest_info/weeds/downloads/wra/Stratiotes-aloides.pdf#page=3",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -1158,8 +1158,8 @@
     "lat": 48,
     "lon": 15,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://gardens.duke.edu/garden-talk/common-duckweed/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -1172,8 +1172,8 @@
     "lat": -34,
     "lon": 19,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://pza.sanbi.org/aponogeton-distachyos",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -1186,8 +1186,8 @@
     "lat": -10,
     "lon": -60,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.aphis.usda.gov/media/document/85775/file#page=3",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -1200,8 +1200,8 @@
     "lat": 35,
     "lon": -85,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://mdc.mo.gov/discover-nature/field-guide/water-shield",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -1214,8 +1214,8 @@
     "lat": 52,
     "lon": 15,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.rhs.org.uk/plants/25646/hottonia-palustris/details",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Parasitic Plants",
@@ -1228,8 +1228,8 @@
     "lat": -32,
     "lon": 116,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.emrc.org.au/Profiles/emrc/Assets/ClientData/Documents/Page_Content/Environmental_Services/BS4Y/EMRC_Bush_Cards_For_Youth-_web_ready_-_artwork_3_.pdf#page=45",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Parasitic Plants",
@@ -1242,22 +1242,22 @@
     "lat": 53,
     "lon": -2,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30116962-2/general-information",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Parasitic Plants",
     "name": "Indian paintbrush",
     "scientific": "Castilleja miniata",
-    "fact": "Root hemiparasite",
+    "fact": "Hemiparasitic perennial herb native to western North America",
     "description": "Colorful bracts surround flowers while roots connect to nearby host plants.",
     "locations": "Western North America",
     "range": "Native range – verify",
     "lat": 44,
     "lon": -113,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.calflora.org/app/taxon?crn=1712",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Parasitic Plants",
@@ -1270,8 +1270,8 @@
     "lat": 18,
     "lon": -66,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/3/1363",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Parasitic Plants",
@@ -1284,22 +1284,22 @@
     "lat": -42,
     "lon": 172,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A60441927-2",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Parasitic Plants",
     "name": "Purple witchweed",
     "scientific": "Striga hermonthica",
-    "fact": "Parasitizes cereal roots",
+    "fact": "Hemiparasite commonly found on sorghum roots",
     "description": "A root parasite that can seriously reduce cereal crop yields.",
-    "locations": "Sub-Saharan Africa; Arabian Peninsula",
+    "locations": "Native to Africa",
     "range": "Native range – verify",
     "lat": 8,
     "lon": 38,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A810025-1/general-information",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Parasitic Plants",
@@ -1326,92 +1326,92 @@
     "lat": 36,
     "lon": 14,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.medicinalplants.doh.gov.ae/en/encyclopedia-of-medicine-plant-of-uae/cynomorium-coccineum",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Prehistoric Plants",
     "name": "Monkey puzzle tree",
     "scientific": "Araucaria araucana",
-    "fact": "Ancient conifer lineage",
+    "fact": "Evergreen conifer native to Chile and Argentina",
     "description": "Rigid overlapping leaves cover branches of this distinctive southern conifer.",
     "locations": "Chile; Argentina",
     "range": "Native range – verify",
     "lat": -38,
     "lon": -71,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A261681-1/general-information",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Prehistoric Plants",
-    "name": "King sago cycad relative",
+    "name": "Chestnut dioon",
     "scientific": "Dioon edule",
-    "fact": "Ancient cycad lineage",
-    "description": "A slow-growing gymnosperm with stiff pinnate leaves and cones.",
+    "fact": "Cone-bearing cycad native to eastern Mexico",
+    "description": "A gymnosperm with stiff, arching pinnate leaves rather than flowers.",
     "locations": "Eastern Mexico",
     "range": "Native range – verify",
     "lat": 20,
     "lon": -97,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=560",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Prehistoric Plants",
     "name": "Queen sago",
     "scientific": "Cycas circinalis",
-    "fact": "Ancient cycad lineage",
+    "fact": "Cycad native to India",
     "description": "A palm-like seed plant that reproduces through exposed ovules rather than flowers.",
     "locations": "Southern India",
     "range": "Native range – verify",
     "lat": 11,
     "lon": 77,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://indiaflora-ces.iisc.ac.in/FloraKarnataka/herbsheet.php?cat=2&id=8",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Prehistoric Plants",
     "name": "Whisk fern",
     "scientific": "Psilotum nudum",
-    "fact": "Early-diverging fern lineage",
-    "description": "Green branching stems bear spore-producing structures; true roots are absent.",
+    "fact": "Rootless fern resembling early vascular plant fossils",
+    "description": "Its similarity to early fossil plants reflects convergent evolution rather than unchanged ancestry.",
     "locations": "Tropical and subtropical regions",
     "range": "Native range – verify",
     "lat": 19,
     "lon": -155,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.botanic.cam.ac.uk/learning/trails/plant-evolution/psilotum-nudum/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Prehistoric Plants",
     "name": "Royal fern",
     "scientific": "Osmunda regalis",
-    "fact": "Ancient fern lineage",
+    "fact": "Large fern with distinct spore-bearing fronds",
     "description": "Fertile portions of fronds carry spores rather than seeds.",
     "locations": "Europe; Africa; Asia",
     "range": "Native range – verify",
     "lat": 48,
     "lon": 2,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/OP/Osmunda",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Prehistoric Plants",
     "name": "Australian tree fern",
     "scientific": "Sphaeropteris cooperi",
-    "fact": "Tree fern lineage",
+    "fact": "Large single-trunked fern reproducing by spores",
     "description": "Large fronds crown an upright trunk-like stem.",
     "locations": "Eastern Australia",
     "range": "Native range – verify",
     "lat": -28,
     "lon": 153,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://ask.ifas.ufl.edu/publication/fp557",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Prehistoric Plants",
@@ -1424,8 +1424,8 @@
     "lat": 55,
     "lon": 15,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://sbs.wsu.edu/ownbeyherbarium/2024/12/18/common-clubmoss-lycopodium-clavatum/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Prehistoric Plants",
@@ -1438,8 +1438,8 @@
     "lat": 61,
     "lon": 25,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://www.botanic.cam.ac.uk/learning/trails/plant-evolution/isoetes-lacustris/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
@@ -1508,8 +1508,8 @@
     "lat": 37,
     "lon": -5,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Abies%20pinsapo",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.miteco.gob.es/en/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/sierra-de-las-nieves/valores-naturales/valores-naturales-bosques-pinsapo.html",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
@@ -1522,8 +1522,8 @@
     "lat": -29,
     "lon": 30,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Encephalartos%20woodii",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A297146-1/general-information",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
@@ -1536,22 +1536,22 @@
     "lat": -27,
     "lon": -109,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Sophora%20toromiro",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A518957-1/general-information",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
     "name": "Hawaiian silversword",
     "scientific": "Argyroxiphium sandwicense",
-    "fact": "High-elevation island endemic",
-    "description": "Silvery leaf rosettes are adapted to exposed volcanic slopes.",
+    "fact": "Endemic silversword of high-elevation Hawaiian volcanic habitats",
+    "description": "Silvery leaves form a rosette; known from high elevations on Maui and Hawai‘i Island.",
     "locations": "Hawaii, USA",
     "range": "Native",
     "lat": 20,
     "lon": -156,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Argyroxiphium%20sandwicense",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://manoa.hawaii.edu/lifesciences/faculty/carr/asan.htm",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
@@ -1569,213 +1569,213 @@
   },
   {
     "category": "Botanical Record Holders",
-    "name": "Giant kelp-like seagrass",
+    "name": "Tape seagrass",
     "scientific": "Enhalus acoroides",
-    "fact": "Leaves can exceed 1 m",
+    "fact": "Seagrass blades can reach about 1.5 m",
     "description": "A large tropical seagrass with long strap-shaped leaves.",
     "locations": "Tropical Indo-Pacific",
     "range": "Native",
     "lat": 5,
     "lon": 120,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Enhalus%20acoroides",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.uforest.org/plants/species?q=Enhalus_acoroides",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Giant bamboo",
     "scientific": "Dendrocalamus giganteus",
-    "fact": "Can exceed 30 m tall",
+    "fact": "Giant woody grass reaching approximately 25–35 m",
     "description": "A towering woody grass forming massive clumps.",
-    "locations": "South and Southeast Asia",
+    "locations": "India, eastern Himalayas, south-central China, Myanmar and Laos",
     "range": "Native",
     "lat": 15,
     "lon": 100,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Dendrocalamus%20giganteus",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/6/3/6393",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Giant rhubarb",
     "scientific": "Gunnera manicata",
-    "fact": "Leaves can exceed 2 m across",
-    "description": "Huge leaves form a canopy over moist ground.",
+    "fact": "Large-leaved Brazilian species; precise dimensions pending verification",
+    "description": "True Gunnera manicata is native to southern Brazil; some horticultural plants called giant rhubarb are hybrids.",
     "locations": "Southern Brazil",
     "range": "Native",
     "lat": -28,
     "lon": -50,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Gunnera%20manicata",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A324610-2",
+    "status": "Source linked – partial check"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Giant raffia palm",
     "scientific": "Raphia regalis",
-    "fact": "Leaves can exceed 20 m long",
+    "fact": "Compound leaves can reach more than 25 m",
     "description": "A palm notable for exceptionally long compound leaves.",
     "locations": "West and Central Africa",
     "range": "Native",
     "lat": 2,
     "lon": 15,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Raphia%20regalis",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.jardibotanic.org/fotos/pdf/publicacion_3_77_PALMS-english.pdf#page=25",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Rootless duckweed",
     "scientific": "Wolffia arrhiza",
-    "fact": "Millimetre-scale flowering plant",
+    "fact": "Tiny floating fronds about 0.5–1 mm long",
     "description": "A tiny floating plant without true roots.",
     "locations": "Europe, Africa and parts of Asia",
     "range": "Native",
     "lat": 48,
     "lon": 16,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Wolffia%20arrhiza",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1044795-2/general-information",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Mountain ash",
     "scientific": "Eucalyptus regnans",
-    "fact": "Can exceed 90 m tall",
+    "fact": "Can reach around 100 m tall",
     "description": "Among the tallest flowering trees, growing in moist temperate forests.",
     "locations": "Victoria and Tasmania, Australia",
     "range": "Native",
     "lat": -37,
     "lon": 146,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Eucalyptus%20regnans",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://pft.tas.gov.au/tree-species/mountain-ash",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
-    "name": "Giant saguaro relative",
+    "name": "Cardón",
     "scientific": "Pachycereus pringlei",
-    "fact": "Can exceed 15 m tall",
+    "fact": "Sheltered specimens can exceed 18 m in height",
     "description": "A massive columnar cactus of the Sonoran region.",
     "locations": "Baja California and Sonora, Mexico",
     "range": "Native",
     "lat": 29,
     "lon": -111,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Pachycereus%20pringlei",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://desertmuseum.org/books/nhsd_cactus_.php",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Medicinal Plants",
     "name": "Quinine tree",
     "scientific": "Cinchona pubescens",
-    "fact": "Source of quinine alkaloids",
-    "description": "Historically important in the development of malaria treatment.",
+    "fact": "Historical source of quinine",
+    "description": "An important species in the history of malaria drug development; not a recommendation to use the raw plant.",
     "locations": "Central and South America",
     "range": "Native",
     "lat": -10,
     "lon": -75,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Cinchona%20pubescens",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.kew.org/plants/cinchona-tree",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Medicinal Plants",
     "name": "Madagascar periwinkle",
     "scientific": "Catharanthus roseus",
-    "fact": "Source of anticancer drug compounds",
-    "description": "Its alkaloids contributed to the development of vincristine and vinblastine.",
+    "fact": "Source of vincristine and vinblastine",
+    "description": "Compounds from the plant contributed to regulated cancer medicines. The plant itself is not a substitute for treatment.",
     "locations": "Madagascar",
     "range": "Native",
     "lat": -19,
     "lon": 47,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Catharanthus%20roseus",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.botanic.cam.ac.uk/learning/trails/medicines/madagascar-periwinkle-catharanthus-roseus/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Medicinal Plants",
     "name": "Opium poppy",
     "scientific": "Papaver somniferum",
-    "fact": "Source of pharmaceutical alkaloids",
-    "description": "Historically important in pain medicine; raw plant products carry serious risks.",
+    "fact": "Historically important source of pharmaceutical alkaloids",
+    "description": "An ancient cultivated poppy with a significant medical history; raw plant products are unsafe to use as medication.",
     "locations": "Cultivated worldwide; native origin uncertain",
     "range": "Cultivated / origin uncertain",
     "lat": 39,
     "lon": 35,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Papaver%20somniferum",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://burkeherbarium.org/waflora/checklist.php?Taxon=Papaver+somniferum",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Medicinal Plants",
     "name": "Ginger",
     "scientific": "Zingiber officinale",
-    "fact": "Studied for nausea",
-    "description": "A cultivated rhizome used in food and traditional medicine.",
+    "fact": "Rhizome studied for several types of nausea",
+    "description": "Human research has mainly evaluated dietary supplements, not ordinary foods; results vary by indication.",
     "locations": "Cultivated across tropical Asia and worldwide",
     "range": "Cultivated / origin uncertain",
     "lat": 18,
     "lon": 100,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Zingiber%20officinale",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.nccih.nih.gov/health/ginger",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Medicinal Plants",
     "name": "Turmeric",
     "scientific": "Curcuma longa",
-    "fact": "Source of curcuminoids",
-    "description": "A spice and traditional medicinal plant; clinical evidence varies by use.",
+    "fact": "Curcumin contributes to turmeric's yellow colour",
+    "description": "An edible spice and source of curcuminoids. Research has not established definitive benefits for most health uses.",
     "locations": "Cultivated in South Asia and other tropical regions",
     "range": "Cultivated / origin uncertain",
     "lat": 20,
     "lon": 78,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Curcuma%20longa",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.nccih.nih.gov/health/turmeric",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Medicinal Plants",
     "name": "Peppermint",
     "scientific": "Mentha × piperita",
-    "fact": "Peppermint oil used for IBS symptoms",
-    "description": "A cultivated hybrid with aromatic leaves; evidence relates to specific preparations.",
+    "fact": "Peppermint oil has been studied for IBS symptoms",
+    "description": "Peppermint is a hybrid of water mint and spearmint; research concerns specific preparations, not all mint products.",
     "locations": "Cultivated worldwide",
     "range": "Cultivated / origin uncertain",
     "lat": 50,
     "lon": 10,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Mentha%20%C3%97%20piperita",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.nccih.nih.gov/health/peppermint-oil",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Medicinal Plants",
     "name": "Senna",
     "scientific": "Senna alexandrina",
-    "fact": "Source of stimulant laxative compounds",
-    "description": "Standardized preparations are used for short-term constipation relief.",
+    "fact": "Source of compounds used in regulated laxatives",
+    "description": "Some regulated medicinal preparations contain standardized senna constituents.",
     "locations": "Northeastern Africa and Arabian Peninsula",
     "range": "Native",
     "lat": 23,
     "lon": 34,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Senna%20alexandrina",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-senna-alexandrina-mill-cassia-senna-l-cassia-angustifolia-vahl-fructus-revision-1_en.pdf#page=4",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Medicinal Plants",
     "name": "German chamomile",
     "scientific": "Matricaria chamomilla",
-    "fact": "Traditional herbal tea",
-    "description": "Aromatic flower heads are used in herbal preparations; evidence varies.",
+    "fact": "Herb with a long history of traditional medicinal use",
+    "description": "Scientific evidence for specific clinical benefits remains insufficient.",
     "locations": "Europe and western Asia",
     "range": "Native",
     "lat": 49,
     "lon": 15,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Matricaria%20chamomilla",
-    "status": "Draft – verify fact and distribution"
+    "source": "https://www.nccih.nih.gov/health/chamomile",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Invasive Plants and Weeds",
@@ -1788,22 +1788,22 @@
     "lat": 42,
     "lon": -83,
     "image": "",
-    "source": "https://www.fs.usda.gov/nrs/pubs/na/R9-TP-001-22.pdf",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.fs.usda.gov/pnw/pubs/pnw_gtr817.pdf#page=65",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Invasive Plants and Weeds",
     "name": "Japanese stiltgrass",
     "scientific": "Microstegium vimineum",
-    "fact": "Forms dense ground cover",
+    "fact": "Produces thick dead plant litter that may inhibit native seedlings",
     "description": "Spreads through shaded and disturbed forest habitats.",
     "locations": "Eastern United States; native Asia",
     "range": "Native and invasive",
     "lat": 36,
     "lon": -84,
     "image": "",
-    "source": "https://www.fs.usda.gov/nrs/pubs/na/R9-TP-001-22.pdf",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.fs.usda.gov/nrs/pubs/na/R9-TP-001-22.pdf#page=24",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Invasive Plants and Weeds",
@@ -1816,36 +1816,36 @@
     "lat": 31,
     "lon": -88,
     "image": "",
-    "source": "https://www.fs.usda.gov/nrs/pubs/na/R9-TP-001-22.pdf",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.fs.usda.gov/sites/default/files/fs_media/fs_document/Major-Forest-Conditions-2022.pdf#page=7",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Invasive Plants and Weeds",
     "name": "Oriental bittersweet",
     "scientific": "Celastrus orbiculatus",
-    "fact": "Smothers trees",
+    "fact": "Invasive woody vine forms dense infestations in tree crowns",
     "description": "Woody climbing vines can overwhelm forest vegetation.",
     "locations": "Eastern North America; native East Asia",
     "range": "Native and invasive",
     "lat": 41,
     "lon": -74,
     "image": "",
-    "source": "https://www.fs.usda.gov/nrs/pubs/na/R9-TP-001-22.pdf",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.srs.fs.usda.gov/pubs/gtr/gtr_srs131.pdf#page=90",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Invasive Plants and Weeds",
     "name": "Japanese barberry",
     "scientific": "Berberis thunbergii",
-    "fact": "Dense shrub thickets",
+    "fact": "Dense, thorny deciduous shrub",
     "description": "Shade-tolerant shrub displaces native understory plants.",
     "locations": "Northeastern United States; native Japan",
     "range": "Native and invasive",
     "lat": 42,
     "lon": -72,
     "image": "",
-    "source": "https://www.fs.usda.gov/nrs/pubs/na/R9-TP-001-22.pdf",
-    "status": "Draft — individual verification pending"
+    "source": "https://landscapeplants.oregonstate.edu/plants/berberis-thunbergii",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Invasive Plants and Weeds",
@@ -1858,22 +1858,22 @@
     "lat": 40,
     "lon": -80,
     "image": "",
-    "source": "https://www.fs.usda.gov/nrs/pubs/na/R9-TP-001-22.pdf",
-    "status": "Draft — individual verification pending"
+    "source": "https://dnr.wisconsin.gov/topic/Invasives/fact/MultifloraRose",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Invasive Plants and Weeds",
     "name": "Tree of heaven",
     "scientific": "Ailanthus altissima",
-    "fact": "Aggressive urban colonizer",
+    "fact": "Invasive tree often found on disturbed sites",
     "description": "Spreads by seed and root sprouts in disturbed areas.",
-    "locations": "United States and Europe; native China",
+    "locations": "Native to China, Taiwan and northern Vietnam; introduced in many regions",
     "range": "Native and invasive",
     "lat": 39,
     "lon": -77,
     "image": "",
-    "source": "https://www.fs.usda.gov/nrs/pubs/na/R9-TP-001-22.pdf",
-    "status": "Draft — individual verification pending"
+    "source": "https://research.fs.usda.gov/silvics/sites/default/files/2025-08/Silvics_Ailanthus%20altissima_English.pdf#page=6",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Invasive Plants and Weeds",
@@ -1886,8 +1886,8 @@
     "lat": 33,
     "lon": -84,
     "image": "",
-    "source": "https://www.fs.usda.gov/nrs/pubs/na/R9-TP-001-22.pdf",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.invasivespeciesinfo.gov/terrestrial/plants/chinese-privet",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Poisonous Plants",
