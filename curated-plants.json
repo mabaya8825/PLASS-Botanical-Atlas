@@ -1304,16 +1304,16 @@
   {
     "category": "Parasitic Plants",
     "name": "Crimson broomrape",
-    "scientific": "Orobanche cruenta",
-    "fact": "Nonphotosynthetic root parasite",
-    "description": "Obtains resources from host roots, including legumes.",
-    "locations": "Europe; Mediterranean region",
+    "scientific": "Orobanche gracilis var. gracilis",
+    "fact": "Nonphotosynthetic flowering-plant parasite",
+    "description": "A holoparasite formerly known as Orobanche cruenta.",
+    "locations": "Central and southern Europe, southwestern Türkiye, Caucasus and northwestern Africa",
     "range": "Native range – verify",
     "lat": 43,
     "lon": 12,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft – verify species details"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77224204-1",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Parasitic Plants",
@@ -1900,8 +1900,8 @@
     "lat": 52,
     "lon": 20,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://plants.ces.ncsu.edu/plants/convallaria-majalis/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Poisonous Plants",
@@ -1914,8 +1914,8 @@
     "lat": 47,
     "lon": 15,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://hort.extension.wisc.edu/articles/autumn-crocus-colchicum-spp/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Poisonous Plants",
@@ -1928,8 +1928,8 @@
     "lat": 49,
     "lon": 18,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://cornellbotanicgardens.org/plant/daphne-0",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Poisonous Plants",
@@ -1942,8 +1942,8 @@
     "lat": 48,
     "lon": 2,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.calflora.org/app/taxon?crn=4023",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Poisonous Plants",
@@ -1956,8 +1956,8 @@
     "lat": 36,
     "lon": -82,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://ipm.ucanr.edu/weeds-identification-gallery/common-pokeweed/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Poisonous Plants",
@@ -1970,8 +1970,8 @@
     "lat": 43,
     "lon": 5,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.dpic.org/faq/daphne",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Poisonous Plants",
@@ -1984,8 +1984,8 @@
     "lat": -23,
     "lon": -45,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.ascension.gov.ac/wp-content/uploads/2024/10/Nature-Notes-Angels-Trumpet.pdf#page=1",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Poisonous Plants",
@@ -1998,50 +1998,50 @@
     "lat": 45,
     "lon": 14,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.bfr.bund.de/en/risk-communication/dialog-formats/bfr-poisonous-plants-garden/common-laburnum/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Unusual Plants",
     "name": "Dancing plant",
     "scientific": "Codariocalyx motorius",
-    "fact": "Moving leaflets",
+    "fact": "Small lateral leaflets move repeatedly during the day",
     "description": "Small lateral leaflets make conspicuous rhythmic movements.",
     "locations": "Tropical Asia",
     "range": "Native / cultivated where noted",
     "lat": 22,
     "lon": 98,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://stories.rbge.org.uk/archives/25705",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Unusual Plants",
     "name": "Dutchman's pipe",
     "scientific": "Aristolochia grandiflora",
-    "fact": "Enormous pipe-shaped flowers",
+    "fact": "Large trumpet-shaped flowers attract insect pollinators",
     "description": "Unusual flowers attract fly pollinators.",
-    "locations": "Central America and Caribbean",
+    "locations": "Mexico to Ecuador; Jamaica",
     "range": "Native / cultivated where noted",
     "lat": 10,
     "lon": -84,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A92978-1/general-information",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Unusual Plants",
     "name": "Bee orchid",
     "scientific": "Ophrys apifera",
-    "fact": "Insect-like flowers",
+    "fact": "Flowers mimic insects through the shape of their lip and other floral parts",
     "description": "Flowers resemble a bee in shape and markings.",
     "locations": "Europe and Mediterranean region",
     "range": "Native / cultivated where noted",
     "lat": 43,
     "lon": 12,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A647746-1/general-information",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Unusual Plants",
@@ -2054,22 +2054,22 @@
     "lat": -35,
     "lon": 149,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://vicflora.rbg.vic.gov.au/flora/taxon/f950ab28-4dd3-45d4-bbd1-1b01811e713a",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Unusual Plants",
     "name": "Hammer orchid",
     "scientific": "Drakaea glyptodon",
-    "fact": "Hinged flower structure",
+    "fact": "Hinged, wasp-mimicking flower lip aids pollen transfer",
     "description": "A movable flower part participates in insect pollination.",
     "locations": "Southwestern Australia",
     "range": "Native / cultivated where noted",
     "lat": -33,
     "lon": 116,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://web.stanford.edu/group/stanfordbirds/SAN/Darwin/T/html/BrestvanKempen/BrestvanKempen2.html",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Unusual Plants",
@@ -2082,8 +2082,8 @@
     "lat": -22,
     "lon": -43,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=A&taxonid=291289",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Unusual Plants",
@@ -2096,22 +2096,22 @@
     "lat": -5,
     "lon": -60,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.selectree.calpoly.edu/tree-detail/1709",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Unusual Plants",
     "name": "Ant plant",
     "scientific": "Myrmecodia tuberosa",
-    "fact": "Hollow ant chambers",
+    "fact": "Swollen stem base contains cavities that shelter ants",
     "description": "Swollen stems provide shelter for ants in a mutualistic relationship.",
     "locations": "Southeast Asia and western Pacific",
     "range": "Native / cultivated where noted",
     "lat": 2,
     "lon": 110,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual verification pending"
+    "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2255",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Ancient and Long-Living Trees",
@@ -2159,29 +2159,29 @@
     "category": "Ancient and Long-Living Trees",
     "name": "Patagonian cypress",
     "scientific": "Pilgerodendron uviferum",
-    "fact": "Centuries; exceptional trees over 500 years",
+    "fact": "Reported ages reach 880 years; trees exceeding 500 years have been documented",
     "description": "Slow-growing conifer of wet southern forests.",
     "locations": "Southern Chile; Argentina",
     "range": "Native",
     "lat": -43,
     "lon": -73.7,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Pilgerodendron%20uviferum",
-    "status": "Age claim pending source verification"
+    "source": "https://www.conifers.org/~conifers/cu/Libocedrus_uvifera.php",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Ancient and Long-Living Trees",
     "name": "Lebanon cedar",
     "scientific": "Cedrus libani",
-    "fact": "Centuries to over 1,000 years in exceptional trees",
-    "description": "Mountain conifer with broad spreading crowns.",
+    "fact": "A crossdated specimen reached 619 years",
+    "description": "The published chronology from 1370 to 1988 provides a documented age, rather than an unverified millennial estimate.",
     "locations": "Turkey; Lebanon; Syria",
     "range": "Native",
     "lat": 34.2,
     "lon": 36,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Cedrus%20libani",
-    "status": "Age claim pending source verification"
+    "source": "https://www.conifers.org/pi/Cedrus_libani.php",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Ancient and Long-Living Trees",
@@ -2201,15 +2201,15 @@
     "category": "Ancient and Long-Living Trees",
     "name": "African yellowwood",
     "scientific": "Afrocarpus falcatus",
-    "fact": "Centuries; exceptional trees may exceed 1,000 years",
+    "fact": "Some large South African specimens are estimated at 1,000–1,500 years, not confirmed by tree-ring dating",
     "description": "Large evergreen forest conifer.",
-    "locations": "Eastern and southern Africa",
+    "locations": "Southern Cape region to Mozambique",
     "range": "Native",
     "lat": -33.9,
     "lon": 23.1,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Afrocarpus%20falcatus",
-    "status": "Age claim pending source verification"
+    "source": "https://trees.stanford.edu/ENCYC/PODgra.htm",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
@@ -2222,8 +2222,8 @@
     "lat": 34,
     "lon": -115,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Larrea%20tridentata",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://plants.ces.ncsu.edu/plants/larrea-tridentata/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
@@ -2236,22 +2236,22 @@
     "lat": 31,
     "lon": 35,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Rheum%20palaestinum",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/19030840/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
     "name": "Desert ironwood",
     "scientific": "Olneya tesota",
-    "fact": "Heat and drought tolerance",
+    "fact": "Drought-tolerant keystone tree of the Sonoran Desert",
     "description": "Dense-wooded desert tree shelters other organisms.",
     "locations": "Sonoran Desert; United States; Mexico",
     "range": "Native",
     "lat": 32,
     "lon": -112,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Olneya%20tesota",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://azsonoradesert.museum/visit/sheets/Olntes.pdf#page=1",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
@@ -2264,36 +2264,36 @@
     "lat": 36,
     "lon": 24,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Atriplex%20halimus",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21972510/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
     "name": "Antarctic pearlwort",
     "scientific": "Colobanthus quitensis",
-    "fact": "Polar cold tolerance",
+    "fact": "Antarctic flowering plant with experimentally studied freezing resistance",
     "description": "Low cushion-forming flowering plant survives exposed cold habitats.",
     "locations": "Antarctic Peninsula; southern South America",
     "range": "Native",
     "lat": -64,
     "lon": -60,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Colobanthus%20quitensis",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6187968/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
     "name": "Saxifrage",
     "scientific": "Saxifraga oppositifolia",
-    "fact": "High Arctic and alpine survival",
+    "fact": "Native to subarctic and subalpine regions of the Northern Hemisphere",
     "description": "Compact growth helps withstand cold and wind.",
     "locations": "Arctic regions; alpine mountains of Eurasia and North America",
     "range": "Native",
     "lat": 70,
     "lon": 20,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Saxifraga%20oppositifolia",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30041728-2",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
@@ -2306,36 +2306,36 @@
     "lat": 15,
     "lon": 30,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Balanites%20aegyptiaca",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/18848776/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Extreme Survivors",
     "name": "Desert poplar",
     "scientific": "Populus euphratica",
-    "fact": "Salt and drought tolerance",
+    "fact": "High tolerance to salt stress; genomic adaptations have been studied",
     "description": "Riparian tree persists in arid regions with access to groundwater.",
     "locations": "Central and western Asia; North Africa",
     "range": "Native",
     "lat": 39,
     "lon": 65,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Populus%20euphratica",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://www.nature.com/articles/ncomms3797",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
     "name": "Low's pitcher plant",
     "scientific": "Nepenthes lowii",
-    "fact": "Nutrients from animal droppings",
+    "fact": "Modified pitchers collect tree shrew droppings for nutrients",
     "description": "Mature pitchers can receive droppings from visiting tree shrews.",
     "locations": "Northern and central Borneo",
     "range": "Native",
     "lat": 4,
     "lon": 115,
     "image": "",
-    "source": "https://powo.science.kew.org/taxon/603752-1",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/20100203/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
@@ -2348,22 +2348,22 @@
     "lat": 17,
     "lon": -96,
     "image": "",
-    "source": "https://powo.science.kew.org/taxon/300867-2",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://www.rhs.org.uk/plants/149227/pinguicula-gigantea/details",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
     "name": "Giant sundew",
     "scientific": "Drosera gigantea",
-    "fact": "Tree-like branching sticky traps",
+    "fact": "Upright branching stems bear small carnivorous leaves",
     "description": "A tall tuberous sundew with many small trapping leaves.",
     "locations": "Southwestern Australia",
     "range": "Native",
     "lat": -32,
     "lon": 116,
     "image": "",
-    "source": "https://powo.science.kew.org/taxon/321849-1",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://utahoutdoors.com/plants/families/droseraceae/drosera/subgenus-ergaleium/section-ergaleium/drosera-gigantea/index.shtml",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
@@ -2376,50 +2376,50 @@
     "lat": 30,
     "lon": -85,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Sarracenia%20psittacina",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://georgiabiodiversity.org/portal/profile?es_id=15362&group=plants",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
     "name": "Corkscrew plant",
     "scientific": "Genlisea violacea",
-    "fact": "Underground spiral traps",
+    "fact": "Underground traps develop from modified leaves",
     "description": "Specialized subterranean leaves trap tiny organisms.",
     "locations": "Brazil",
     "range": "Native",
     "lat": -15,
     "lon": -48,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Genlisea%20violacea",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://cpn.carnivorousplants.org/articles/CPNv49n1p39_43.pdf#page=4",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
     "name": "West African carnivorous liana",
     "scientific": "Triphyophyllum peltatum",
-    "fact": "Temporary carnivorous leaves",
+    "fact": "Phosphorus deficiency can trigger temporary carnivorous glandular leaves",
     "description": "Produces sticky trapping leaves during part of its development.",
     "locations": "Guinea; Sierra Leone; Liberia; Ivory Coast",
     "range": "Native",
     "lat": 8,
     "lon": -10,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Triphyophyllum%20peltatum",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37191044/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
     "name": "Rainbow plant",
     "scientific": "Byblis liniflora",
-    "fact": "Sticky glandular leaves",
-    "description": "Slender leaves capture small insects on adhesive secretions.",
+    "fact": "Glandular surfaces produce clear, sticky droplets",
+    "description": "An annual herb from northern tropical Australia and southern New Guinea.",
     "locations": "Northern Australia; New Guinea",
     "range": "Native",
     "lat": -13,
     "lon": 132,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Byblis%20liniflora",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://auscps.com/wp-content/uploads/2015/01/carniflora04.pdf#page=24",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Carnivorous Plants",
@@ -2432,22 +2432,22 @@
     "lat": -38,
     "lon": 145,
     "image": "",
-    "source": "https://powo.science.kew.org/results?q=Drosera%20binata",
-    "status": "Draft – verify featured fact and range"
+    "source": "https://www.rhs.org.uk/plants/6133/drosera-binata/details",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Turtle grass",
     "scientific": "Thalassia testudinum",
-    "fact": "Flowering plant; turtle forage",
+    "fact": "Submerged marine flowering plant with broad ribbon-like leaves",
     "description": "Dense meadows provide shelter and food for marine animals.",
     "locations": "Caribbean; Gulf of Mexico",
     "range": "Representative range",
     "lat": 19,
     "lon": -84,
     "image": "",
-    "source": "https://ocean.si.edu/ocean-life/plants-algae/seagrass-and-seagrass-beds",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://repository.library.noaa.gov/view/noaa/9204/noaa_9204_DS1.pdf#page=116",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2460,36 +2460,36 @@
     "lat": 18,
     "lon": -66,
     "image": "",
-    "source": "https://ocean.si.edu/ocean-life/plants-algae/seagrass-and-seagrass-beds",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://txmarspecies.tamug.edu/vegdetails.cfm?scinameID=Syringodium+filiforme",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Shoal grass",
     "scientific": "Halodule wrightii",
-    "fact": "Flowering plant; shallow-water colonizer",
+    "fact": "Shallow-water seagrass with very narrow, flat leaves",
     "description": "Narrow blades grow in shallow coastal sediments.",
     "locations": "Western Atlantic; Caribbean",
     "range": "Representative range",
     "lat": 25,
     "lon": -81,
     "image": "",
-    "source": "https://ocean.si.edu/ocean-life/plants-algae/seagrass-and-seagrass-beds",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://txmarspecies.tamug.edu/vegdetails.cfm?scinameID=Halodule+wrightii",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Paddle grass",
     "scientific": "Halophila decipiens",
-    "fact": "Flowering plant; deep-growing seagrass",
+    "fact": "Pantropical seagrass found in shallow and deep sandy habitats",
     "description": "Small paired leaves can grow at unusual depths for flowering plants.",
     "locations": "Tropical Atlantic; Indo-Pacific",
     "range": "Representative range",
     "lat": 7,
     "lon": 125,
     "image": "",
-    "source": "https://ocean.si.edu/ocean-life/plants-algae/seagrass-and-seagrass-beds",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://www.hawaii.edu/reefalgae/invasive_algae/seagrasses/halophila_decipiens.htm",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2502,78 +2502,78 @@
     "lat": 44,
     "lon": -124,
     "image": "",
-    "source": "https://ocean.si.edu/ocean-life/plants-algae/seagrass-and-seagrass-beds",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://www.nps.gov/articles/surfgrass.htm",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Torrey surfgrass",
     "scientific": "Phyllospadix torreyi",
-    "fact": "Flowering plant; wave tolerance",
+    "fact": "Marine flowering plant adapted to turbulent coastal waters",
     "description": "Forms beds on exposed rocky shores.",
     "locations": "California; Baja California",
     "range": "Representative range",
     "lat": 34,
     "lon": -119,
     "image": "",
-    "source": "https://ocean.si.edu/ocean-life/plants-algae/seagrass-and-seagrass-beds",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://home.nps.gov/articles/surfgrass.htm",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Dugong grass",
     "scientific": "Halophila ovalis",
-    "fact": "Flowering plant; dugong forage",
+    "fact": "Documented as dugong forage in Malaysian seagrass meadows",
     "description": "Small oval leaves form low underwater meadows.",
     "locations": "Indo-Pacific",
     "range": "Representative range",
     "lat": -20,
     "lon": 147,
     "image": "",
-    "source": "https://ocean.si.edu/ocean-life/plants-algae/seagrass-and-seagrass-beds",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://www.sciencedirect.com/science/article/pii/S0272771421005199",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Giant kelp",
     "scientific": "Macrocystis pyrifera",
-    "fact": "Brown alga; underwater forest",
+    "fact": "Brown alga forming underwater forests, not a flowering plant",
     "description": "Gas-filled floats support long fronds toward sunlight.",
     "locations": "Eastern Pacific; southern temperate oceans",
     "range": "Representative range",
     "lat": 35,
     "lon": -121,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://under-morro-bay.ucsd.edu/plants-and-algae/giant-kelp",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Bull kelp",
     "scientific": "Nereocystis luetkeana",
-    "fact": "Brown alga; floating canopy",
+    "fact": "Brown kelp with a single gas-filled float supporting surface blades",
     "description": "A large terminal float supports a canopy of blades.",
     "locations": "Northeastern Pacific",
     "range": "Representative range",
     "lat": 48,
     "lon": -125,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://repository.library.noaa.gov/view/noaa/48506/noaa_48506_DS1.pdf#page=9",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Sugar kelp",
     "scientific": "Saccharina latissima",
-    "fact": "Brown alga; ribbon blades",
+    "fact": "Brown marine alga with a long blade, reaching about 4.9 m",
     "description": "Broad blades grow in cold coastal waters.",
     "locations": "North Atlantic; North Pacific",
     "range": "Representative range",
     "lat": 60,
     "lon": -5,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://www.fisheries.noaa.gov/species/sugar-kelp",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2586,8 +2586,8 @@
     "lat": 56,
     "lon": -6,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://repository.library.noaa.gov/view/noaa/45755/noaa_45755_DS3.pdf#page=43",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2600,22 +2600,22 @@
     "lat": 36,
     "lon": 139,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://marine.ucsc.edu/data-products/invasive-species/undaria-identification-guide.pdf#page=2",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Floating sargassum",
     "scientific": "Sargassum natans",
-    "fact": "Brown alga; floating habitat",
+    "fact": "Free-floating brown alga occurring in pelagic mats",
     "description": "Free-floating mats shelter open-ocean animals.",
     "locations": "Tropical Atlantic; Sargasso Sea",
     "range": "Representative range",
     "lat": 28,
     "lon": -60,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://www.mdpi.com/2227-9717/11/3/685",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2628,8 +2628,8 @@
     "lat": 55,
     "lon": -5,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://repository.library.noaa.gov/view/noaa/45755/noaa_45755_DS1.pdf#page=39",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2642,8 +2642,8 @@
     "lat": 48,
     "lon": -5,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://txmarspecies.tamug.edu/vegdetails.cfm?scinameID=Ulva+lactuca",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2656,64 +2656,64 @@
     "lat": 38,
     "lon": 15,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://plant-directory.ifas.ufl.edu/plant-directory/caulerpa-taxifolia/",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Sea grapes",
     "scientific": "Caulerpa lentillifera",
-    "fact": "Green alga; beadlike branches",
+    "fact": "Green alga with grape-like spherical branchlets",
     "description": "Grape-shaped branchlets distinguish this edible seaweed.",
     "locations": "Indo-Pacific",
     "range": "Representative range",
     "lat": 20,
     "lon": 120,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://www.jircas.go.jp/project/aquacult_Thailand/data/caulerpa_lentillifera.html",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Mermaid's wineglass",
     "scientific": "Acetabularia acetabulum",
-    "fact": "Green alga; giant single cell",
+    "fact": "Umbrella-shaped green alga consisting of a single large cell",
     "description": "A single cell forms a stalk and umbrella-shaped cap.",
     "locations": "Mediterranean; eastern Atlantic",
     "range": "Representative range",
     "lat": 37,
     "lon": 15,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://www.yoursea.org/en/prebivalci-tvojega-morja/apneni-deznicek",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Cactus algae",
     "scientific": "Halimeda opuntia",
-    "fact": "Green alga; calcium carbonate",
+    "fact": "Green alga with calcified segments",
     "description": "Calcified segments contribute sediment to tropical reefs.",
     "locations": "Tropical Atlantic; Indo-Pacific",
     "range": "Representative range",
     "lat": 18,
     "lon": -65,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://invasions.si.edu/nemesis/panama/species_summary/6925",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
     "name": "Irish moss",
     "scientific": "Chondrus crispus",
-    "fact": "Red alga; carrageenan",
+    "fact": "Red alga with flattened, fan-like fronds",
     "description": "Cartilaginous branching fronds grow on rocky shores.",
     "locations": "North Atlantic",
     "range": "Representative range",
     "lat": 53,
     "lon": -10,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://repository.library.noaa.gov/view/noaa/40316/noaa_40316_DS1.pdf#page=17",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2726,8 +2726,8 @@
     "lat": 58,
     "lon": -6,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://repository.library.noaa.gov/view/noaa/40316/noaa_40316_DS1.pdf#page=19",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2740,8 +2740,8 @@
     "lat": 57,
     "lon": -5,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://repository.library.noaa.gov/view/noaa/45755/noaa_45755_DS1.pdf#page=66",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Aquatic Plants",
@@ -2754,8 +2754,8 @@
     "lat": 35,
     "lon": 140,
     "image": "",
-    "source": "https://www.algaebase.org/",
-    "status": "Draft – verify species-specific fact and range"
+    "source": "https://invasions.si.edu/nemesis/species_summary/11560",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
@@ -2768,22 +2768,22 @@
     "lat": 22,
     "lon": 105,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://threatenedconifers.rbge.org.uk/conifers/xanthocyparis-vietnamensis",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
     "name": "Saint Helena redwood",
-    "scientific": "Trochetiopsis erythroxylon",
-    "fact": "Extinct in the wild historically",
-    "description": "A tree preserved through cultivation and restoration efforts.",
+    "scientific": "Melhania erythroxylon",
+    "fact": "Recorded as extinct in its native St Helena range",
+    "description": "A shrub or tree formerly known scientifically as Trochetiopsis erythroxylon.",
     "locations": "Saint Helena",
     "range": "Native / cultivated as noted",
     "lat": -16,
     "lon": -5.7,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A824342-1",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
@@ -2796,176 +2796,176 @@
     "lat": 33,
     "lon": -117,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://threatenedconifers.rbge.org.uk/conifers/pinus-torreyana",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
-    "name": "Hawaiian silversword relative",
+    "name": "ʻŌlulu",
     "scientific": "Brighamia insignis",
-    "fact": "Extremely rare in the wild",
-    "description": "A succulent-stemmed Hawaiian plant threatened by habitat loss and pollination challenges.",
-    "locations": "Kauai, Hawaii",
+    "fact": "Listed as Critically Endangered by IUCN in Kew's species profile",
+    "description": "A Hawaiian endemic succulent shrub in the bellflower family, not a silversword relative.",
+    "locations": "Niʻihau and Kauaʻi, Hawaii",
     "range": "Native / cultivated as noted",
     "lat": 22,
     "lon": -159,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A139643-1/general-information",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
     "name": "Pennantia",
     "scientific": "Pennantia baylisiana",
-    "fact": "Historically known from one wild tree",
+    "fact": "Historically documented from a single surviving wild tree",
     "description": "A rare island tree propagated for conservation.",
     "locations": "Three Kings Islands, New Zealand",
     "range": "Native / cultivated as noted",
     "lat": -34,
     "lon": 173,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://www.nzpcn.org.nz/site/assets/files/0/14/477/pennantia-baylisiana.pdf#page=1",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
     "name": "Florida torreya",
     "scientific": "Torreya taxifolia",
-    "fact": "Severe population decline",
+    "fact": "A published 2024 study reports a historical population loss of approximately 99%",
     "description": "A conifer affected by disease and habitat pressures.",
     "locations": "Florida and Georgia, USA",
     "range": "Native / cultivated as noted",
     "lat": 30.5,
     "lon": -85,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://research.fs.usda.gov/treesearch/68182",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
     "name": "Chinese swamp cypress",
     "scientific": "Glyptostrobus pensilis",
-    "fact": "Threatened wetland conifer",
+    "fact": "Critically Endangered wetland conifer",
     "description": "A deciduous conifer adapted to waterlogged habitats.",
-    "locations": "China; Vietnam; Laos",
+    "locations": "Historically southeastern China; confirmed wild stands in Vietnam and Laos",
     "range": "Native / cultivated as noted",
     "lat": 24,
     "lon": 108,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://threatenedconifers.rbge.org.uk/conifers/glyptostrobus-pensilis",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Rare and Endangered Plants",
     "name": "Grandidier's baobab",
     "scientific": "Adansonia grandidieri",
-    "fact": "Restricted dry forest habitat",
+    "fact": "Baobab native to dry habitats of western Madagascar",
     "description": "A towering baobab threatened by habitat conversion.",
     "locations": "Western Madagascar",
     "range": "Native / cultivated as noted",
     "lat": -20,
     "lon": 45,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://powo.science.kew.org/taxon/558630-1",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
-    "name": "Giant water lily",
+    "name": "Bolivian giant water lily",
     "scientific": "Victoria boliviana",
-    "fact": "Leaves exceeding 3 metres across",
+    "fact": "Record leaf diameter of 3.2 m reported in Bolivia",
     "description": "A giant floating-leaved water lily.",
     "locations": "Bolivian wetlands",
     "range": "Native / cultivated as noted",
     "lat": -14,
     "lon": -65,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://www.kew.org/plants/victoria-boliviana",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Queen of the Andes",
     "scientific": "Puya raimondii",
-    "fact": "Flowering stalk reaching around 10 metres",
+    "fact": "Flower spikes may reach 10–12 m",
     "description": "A giant high-altitude bromeliad with a spectacular flowering stalk.",
     "locations": "Peru; Bolivia",
     "range": "Native / cultivated as noted",
     "lat": -16,
     "lon": -69,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://www.guinnessworldrecords.com/world-records/largest-inflorescence",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Giant horsetail",
     "scientific": "Equisetum giganteum",
-    "fact": "Stems several metres tall",
+    "fact": "Giant horsetail with stems reported over 5 m tall",
     "description": "An unusually tall member of the horsetail lineage.",
     "locations": "Central and South America",
     "range": "Native / cultivated as noted",
     "lat": -10,
     "lon": -70,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://digitalcommons.fiu.edu/nanna/record/10591/files/FI10022522.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=103",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Giant orchid",
     "scientific": "Grammatophyllum speciosum",
-    "fact": "Massive clumping orchid",
+    "fact": "Massive clumping orchid; exceptional plants may weigh up to 2 tonnes",
     "description": "Large mature clumps can support numerous long flower spikes.",
     "locations": "Southeast Asia",
     "range": "Native / cultivated as noted",
     "lat": 4,
     "lon": 102,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://www.gardensbythebay.com.sg/en/learn-with-us/explore-resources/whats-blooming/tiger-orchid-yellow-flowered-form.html",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Giant stinging tree",
     "scientific": "Dendrocnide excelsa",
-    "fact": "Tall rainforest stinging tree",
+    "fact": "Rainforest tree reaching up to 40 m with stinging hairs",
     "description": "An unusually large member of the nettle family.",
     "locations": "Eastern Australia",
     "range": "Native / cultivated as noted",
     "lat": -27,
     "lon": 153,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?lvl=sp&name=Dendrocnide~excelsa&page=nswfl",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Giant lobelia",
     "scientific": "Lobelia deckenii",
-    "fact": "Large alpine rosette",
+    "fact": "Monocarpic montane plant native to Kilimanjaro",
     "description": "A striking giant herb adapted to tropical alpine environments.",
-    "locations": "East African mountains",
+    "locations": "Kilimanjaro, Tanzania",
     "range": "Native / cultivated as noted",
     "lat": 0,
     "lon": 37,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://powo.science.kew.org/taxon/143159-1",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
     "name": "Giant bamboo",
     "scientific": "Dendrocalamus asper",
-    "fact": "Culms can exceed 20 metres",
+    "fact": "Reported culm height of 15–20 m",
     "description": "A very large woody grass cultivated throughout tropical Asia.",
     "locations": "Tropical Asia; cultivated elsewhere",
     "range": "Native / cultivated as noted",
     "lat": 18,
     "lon": 99,
     "image": "",
-    "source": "https://powo.science.kew.org/",
-    "status": "Draft — individual source verification pending"
+    "source": "https://www.itto.int/files/user/pdf/publications/PD%20146%2002/pd146-02-1%20rev1%28F%29%20e.pdf#page=44",
+    "status": "Featured fact source checked"
   },
   {
     "category": "Botanical Record Holders",
